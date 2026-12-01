@@ -1,35 +1,37 @@
 # TokenFunPlus product websites
 
-Independent English product pages, published through GitHub Pages:
+English-language sites for TokenFunPlus projects:
 
-- [Cove](https://tokenfunplus.github.io/cove/) — a local-first AI chat app for Mac, available in public beta.
+- [Cove for Mac](https://www.hicove.io/) — a local-first AI chat app for Mac, available in public beta.
 - [Binance Studio](https://tokenfunplus.github.io/binance-studio/) — a browser extension with public source and installation instructions.
 
 ## Develop
 
-The site uses plain HTML, CSS, and JavaScript, with no build step or runtime dependencies. Cove uses a light product layout with actual application screenshots; Binance Studio includes original WebGL artwork. Fonts are self-hosted.
+The site uses plain HTML, CSS, and JavaScript, with no build step or runtime dependencies. The portfolio links to the official Cove website. Binance Studio includes original WebGL artwork. Fonts are self-hosted.
 
 ```sh
 make check
 make preview
 ```
 
-Open `http://localhost:4178/`. Product content lives in `docs/cove/` and `docs/binance-studio/`; Cove has its own stylesheet and interactions in `docs/cove/`; shared site assets and Binance Studio visuals live in `docs/assets/`.
+Open `http://localhost:4178/`. Binance Studio lives in `docs/binance-studio/`. Shared site assets and Binance Studio visuals live in `docs/assets/`.
 
 GitHub Pages publishes `docs/` from `main`. A push to that branch triggers a new deployment. Keep this source setting when updating the site.
+
+## Cove website
+
+The official product page and release information live at [www.hicove.io](https://www.hicove.io/). On Cove releases, publish product and download updates on that site. Keep `docs/cove/index.html` as the immediate redirect for existing GitHub Pages links. Its script carries section bookmarks such as `#preview` and `#download` to the corresponding section. Browsers without JavaScript use the HTML redirect. Previously published images, fonts and other static assets remain available at their original URLs.
 
 ## Content and privacy
 
 - All copy is English. Product capabilities must match the relevant project documentation.
-- Cove is public and its `0.1.0-beta.15` release is available. Keep the version, requirements, release links, file chat limits, and download link aligned with the published GitHub release. The current UI is English and user content supports Unicode. Screenshot previews on the website do not contact a model provider.
-- Cove stores history locally. Installed local chat, selected-document search, and speech run on this Mac; cloud Providers receive the prompt and selected context when chosen. Do not imply every catalog candidate is integrated or every Provider supports confidential inference.
 - Binance Studio screenshots come from its public simulation pages. Prices and orders shown are examples, with no account connected.
 - Keep credentials, conversation data, personal notes, and local application state out of this repository.
 - The site has no analytics, forms, external fonts, or third-party runtime scripts.
 
 ## Motion and graphics
 
-`docs/assets/scenes.js` renders Binance Studio's wireframe terrain with native WebGL. Pointer movement changes its perspective, and its palette follows the selected cockpit preview. Cove uses restrained interface transitions and static application captures, with reduced-motion support.
+`docs/assets/scenes.js` renders Binance Studio's wireframe terrain with native WebGL. Pointer movement changes its perspective, and its palette follows the selected cockpit preview.
 
 Motion can be paused in the hero. Reduced-motion preferences and data-saving mode start with a still frame. Rendering stops outside the viewport and when the page is hidden. The drawing resolution and frame rate are capped, with lower limits on small screens. Static SVG artwork remains visible when WebGL is unavailable or its context is lost; a restored context recreates the graphics resources.
 
