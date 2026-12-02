@@ -21,7 +21,7 @@ GitHub Pages publishes `docs/` from `main`. A push to that branch triggers a new
 ## Content and privacy
 
 - All copy is English. Product capabilities must match the relevant project documentation.
-- Cove is public and its `0.1.0-beta.15` release is available. Keep the version, requirements, release links, file chat limits, and download link aligned with the published GitHub release. The current UI is English and user content supports Unicode. Screenshot previews on the website do not contact a model provider.
+- Cove is public and its `0.1.0-beta.16` release is available. Keep the version, requirements, release links, file chat limits, and download link aligned with the published GitHub release. The current UI is English and user content supports Unicode. Screenshot previews on the website do not contact a model provider.
 - Cove stores history locally. Installed local chat, selected-document search, and speech run on this Mac; cloud Providers receive the prompt and selected context when chosen. Do not imply every catalog candidate is integrated or every Provider supports confidential inference.
 - Binance Studio screenshots come from its public simulation pages. Prices and orders shown are examples, with no account connected.
 - Keep credentials, conversation data, personal notes, and local application state out of this repository.
@@ -70,3 +70,5 @@ The Beta 13 update follows [Cove v0.1.0-beta.13](https://github.com/tokenfunplus
 The Beta 14 update follows [Cove v0.1.0-beta.14](https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.14), with Provider presets, NearAI production access, three additional managed chat models, and downgrade compatibility guidance. Feature source is Cove commit `f4c5bce00391e223cb05a3dcbd53d0c71f64667a`, merged through PR #59. Existing screenshots retain their recorded synthetic provenance; this update changes release copy and links only.
 
 The Beta 15 update follows [Cove v0.1.0-beta.15](https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.15). It covers personal Mini Apps, manual actions in browser Chat, interactive card rankings, and restoring a pre-upgrade backup for Beta 14. The tagged Cove source is `81624d0adbbcee8ba3b4e7567ae7e7ee892a8322`. Existing screenshots retain the provenance recorded above.
+
+The Beta 16 update follows [Cove v0.1.0-beta.16](https://github.com/tokenfunplus/cove/releases/tag/v0.1.0-beta.16). It covers screen capture in the Quick Panel, Mini Apps beside Chat, and restoring a backup to return to Beta 15.
