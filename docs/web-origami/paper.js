@@ -14,20 +14,32 @@ for(const choice of choices){
   });
 }
 
-const motions=[
-  ['translateY(0)','translateY(-16%) rotate(-7deg)','translateY(5%) rotate(3deg)','translateY(-2%)','translateY(0)'],
-  ['rotate(0)','translate(24%,-10%) rotate(35deg)','translate(-22%,6%) rotate(-22deg)','rotate(8deg)','rotate(0)'],
-  ['rotateY(0)','rotateY(67deg)','rotateY(-55deg)','rotateY(13deg)','rotateY(0)']
-];
-document.querySelectorAll('.scenes [role=button]').forEach((el,i)=>{
-  const item=el.querySelector('i');
+// Small motion studies. No data leaves the page.
+const motions={
+  glaze:['translateY(0)','translateY(-7%) rotate(-5deg)','translateY(2%) rotate(2deg)','translateY(0)'],
+  tide:['translateY(0)','translateY(-8%) rotate(-4deg)','translateY(4%) rotate(3deg)','translateY(-2%)','translateY(0)'],
+  leaf:['rotate(0)','translate(11%,-12%) rotate(24deg)','translate(-14%,6%) rotate(-15deg)','rotate(6deg)','rotate(0)'],
+  stone:['translateX(0)','translateX(-20%) rotate(-9deg)','translateX(15%) rotate(7deg)','translateX(0)'],
+  wish:['rotate(0)','rotate(13deg)','rotate(-8deg)','rotate(5deg)','rotate(-2deg)','rotate(0)'],
+  screen:['scale(1)','scale(.96)','scale(1)']
+};
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+document.querySelectorAll('.scenes [role=button]').forEach(el=>{
+  const item=el.querySelector('i'),frames=motions[el.classList[0]];
+  let active;
   function play(){
-    item.getAnimations().forEach(a=>a.cancel());
-    const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-    item.animate(reduced?{opacity:[1,.65,1]}:{transform:motions[i]},{duration:reduced?220:1350,easing:'ease-in-out'});
+    active?.cancel();
+    el.classList.remove('playing');
+    if(!reduced.matches){
+      // Flush only this print so repeated taps retrigger its stroke or ripple.
+      void item.offsetWidth;
+      el.classList.add('playing');
+    }
+    active=item.animate(reduced.matches?{opacity:[1,.65,1]}:{transform:frames},{duration:reduced.matches?200:1900,easing:'ease-in-out'});
+    active.onfinish=()=>el.classList.remove('playing');
   }
   el.addEventListener('click',play);
   el.addEventListener('keydown',e=>{
-    if(e.key==='Enter'||e.key===' '){e.preventDefault();play()}
+    if(!e.repeat&&(e.key==='Enter'||e.key===' ')){e.preventDefault();play()}
   });
 });
