@@ -1,0 +1,54 @@
+1
+00:00:00,000 --> 00:00:03,500
+Web Origami 2.0 introduces workflows.
+One edit, every visit.
+
+2
+00:00:03,650 --> 00:00:05,780
+Open Workflows and choose Record workflow.
+
+3
+00:00:05,900 --> 00:00:08,300
+Scroll until the banner appears.
+
+4
+00:00:08,350 --> 00:00:11,110
+Pick the banner to hide it.
+
+5
+00:00:11,230 --> 00:00:13,390
+Save a preset for this page or the whole site.
+
+6
+00:00:13,440 --> 00:00:15,650
+Turn on Run on load.
+
+7
+00:00:15,750 --> 00:00:18,000
+The banner stays hidden on your next visit.
+
+8
+00:00:18,150 --> 00:00:22,690
+Use branches and loops to respond
+to elements as they appear or disappear.
+
+9
+00:00:22,850 --> 00:00:25,230
+Pause when a step can’t find its target.
+
+10
+00:00:25,320 --> 00:00:27,260
+Pick the new location on the page.
+
+11
+00:00:27,310 --> 00:00:29,820
+Retry just that step and check the result.
+
+12
+00:00:29,940 --> 00:00:32,910
+Start with one of ten editable templates.
+
+13
+00:00:33,060 --> 00:00:36,000
+Web Origami for Chrome.
+Make the web yours.

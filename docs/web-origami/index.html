@@ -2,40 +2,104 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Restyle live lists, galleries, tables and forms in Chrome. Preview 130 layouts and effects, save personal presets and restore the original page.">
-<title>Web Origami 1.1 · MA for Chrome</title>
+<meta name="description" content="Record the changes you make to a website. Hide banners, restyle a gallery and replay your workflow on the pages you choose, locally in Chrome.">
+<meta name="theme-color" content="#faf8f0">
+<meta property="og:title" content="Web Origami 2.0 · Workflows for Chrome">
+<meta property="og:description" content="Give a familiar page a layout you love. Save your changes as a workflow and replay them on every visit.">
+<meta property="og:url" content="https://tokenfunplus.github.io/web-origami/">
+<meta property="og:image" content="https://tokenfunplus.github.io/web-origami/workflow.jpg">
+<link rel="canonical" href="https://tokenfunplus.github.io/web-origami/">
+<title>Web Origami 2.0 · Workflows for Chrome</title>
 <link rel="icon" href="mark.png">
 <link rel="stylesheet" href="paper.css">
 <script src="paper.js" defer></script>
 <header><a class="brand" href="./"><img src="mark.png" alt="">Web Origami</a>
-<nav><a href="#studio">Style Studio</a><a href="privacy.html">Privacy</a><a class="try" href="#play">Motion studies ↓</a></nav></header>
+<nav aria-label="Main"><a href="#workflow">Workflows</a><a href="#play">Effects</a><a href="privacy.html">Privacy</a><a class="try" href="#install">Get started ↓</a></nav></header>
 <main>
-<section class="hero">
+<section class="hero" id="demo">
 <div class="copy">
-<div class="meta">Chrome extension &nbsp; / &nbsp; 1.1 &nbsp; MA</div>
-<h1>Fold the web<br><em>your way.</em></h1>
-<p>Spin a gallery into a globe. Give a long list room to breathe. Web Origami rearranges the page in Chrome, keeping the original links and controls within reach.</p>
-<div class="actions"><a class="cta" href="#play">See the new scenes <span>↓</span></a><a href="#install">How to use it ↓</a></div>
+<div class="meta">Web Origami &nbsp; / &nbsp; 2.0 for Chrome</div>
+<h1>Your changes,<br><em>on repeat.</em></h1>
+<p>Hide a banner when it appears. Turn a list into a gallery. Record both as a workflow and let Chrome replay it each time you visit.</p>
+<div class="actions"><span class="cta run" role="button" tabindex="0" aria-controls="example"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2L14 8L4 14Z"/></svg><span>Run the example</span></span>
+<a href="#film">Watch the film ↘</a></div>
 </div>
-<div class="stage">
+<div class="stage" id="example" data-step="3">
+<div class="demo-guide"><span>Print archive</span><div class="styles" role="group" aria-label="Arrange the prints"><span role="button" tabindex="0" aria-pressed="true" data-form="fan">Fan</span><span role="button" tabindex="0" aria-pressed="false" data-form="grid">Grid</span><span role="button" tabindex="0" aria-pressed="false" data-form="pond">Pond</span></div>
+<span class="live" role="status" aria-live="polite">Preview</span></div>
 <div class="art" data-form="fan" role="img" aria-label="A fan of five watercolor prints">
 <figure><i></i><figcaption>01 &nbsp; Camellia</figcaption></figure>
 <figure><i></i><figcaption>02 &nbsp; Koi</figcaption></figure>
-<figure><i></i><figcaption>03 &nbsp; First snow</figcaption></figure>
+<figure><i></i><figcaption>03 &nbsp; Mount Fuji</figcaption></figure>
 <figure><i></i><figcaption>04 &nbsp; Ginkgo</figcaption></figure>
 <figure><i></i><figcaption>05 &nbsp; Swallow</figcaption></figure>
+<div class="sponsor" aria-hidden="true">Spring sale <b>20% off all prints</b> ↗</div>
 </div>
-<div class="styles" role="group" aria-label="Arrange the prints"><span role="button" tabindex="0" aria-pressed="true" data-form="fan">Fan</span><span role="button" tabindex="0" aria-pressed="false" data-form="grid">Grid</span><span role="button" tabindex="0" aria-pressed="false" data-form="pond">Pond</span></div>
+
+<div class="demo-controls" role="group" aria-label="Preview each step">
+<span role="button" tabindex="0" data-phase="1" aria-pressed="false"><i>01</i>Scroll</span>
+<span role="button" tabindex="0" data-phase="2" aria-pressed="false"><i>02</i>Hide banner</span>
+<span role="button" tabindex="0" data-phase="3" aria-pressed="true"><i>03</i>Restyle</span>
+</div>
 </div>
 </section>
-<section class="studio" id="studio">
-<div><div class="meta">01 &nbsp; / &nbsp; Style Studio</div><h2>A little more<br> <em>breathing room.</em></h2>
-<p>Hover over a layout to preview it with your own pictures and text. Move away to return to the page, or click to keep the change.</p>
-<p>Choose your type, ink and paper in Style Studio. Save a preset for another page or remember the arrangement for one site.</p></div>
-<img src="studio.webp" alt="A print catalog with Style Studio open. The cards have a pale green background and rounded corners." loading="lazy">
+<section id="workflow" class="guides">
+<div class="meta">01 &nbsp; / &nbsp; Workflow Studio</div>
+<h2>Decide what happens <em>when.</em></h2>
+<div class="studio">
+<div class="tour" role="group" aria-label="Choose a product screenshot">
+<div role="button" tabindex="0" data-screen="studio" aria-pressed="true" aria-controls="shots">
+<h3>Follow a run</h3>
+<p>Connect steps with branches and loops. Watch the path light up, pause on a missed target and retry a single step.</p>
+</div>
+<div role="button" tabindex="0" data-screen="library" aria-pressed="false" aria-controls="shots">
+<h3>Keep a library</h3>
+<p>Start with ten templates. Group workflows by site, check for conflicts and restore an earlier version when a website changes.</p>
+</div>
+<div role="button" tabindex="0" data-screen="style" aria-pressed="false" aria-controls="shots">
+<h3>Record a layout</h3>
+<p>Choose from 130 layouts and effects. Adjust spacing, color and shape, then record your design alongside a CSS class filter.</p>
+</div>
+</div>
+<div id="shots">
+<a href="workflow-studio.png" target="_blank" rel="noopener" data-view="studio"><img src="workflow-studio.png" width="1420" height="1000" alt="The visual debugger paused at an assertion, with a timeline showing completed steps. Open full size." loading="lazy"></a>
+<a href="workflow-library.png" target="_blank" rel="noopener" data-view="library" hidden><img src="workflow-library.png" alt="Dark mode library with two workflows, favorites, a folder and tags. Open full size." loading="lazy"></a>
+<a href="studio.webp" target="_blank" rel="noopener" data-view="style" hidden><img src="studio.webp" alt="A print catalog with Style Studio open. The cards have a pale green background and rounded corners. Open full size." loading="lazy"></a>
+</div>
+</div>
 </section>
+<!-- film:start -->
+<section class="film" id="film" aria-label="Web Origami 2.0 film">
+<div class="meta">02 &nbsp; / &nbsp; The film</div>
+<h2>Watch a workflow <em>unfold.</em></h2>
+<div class="theater">
+<video playsinline preload="none" poster="workflow.jpg" aria-label="Web Origami 2.0. A demonstration with English titles and instrumental music." src="workflow.mp4"></video>
+<span class="screen-toggle" role="button" tabindex="0" aria-label="Play film"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M11 5L31 18L11 31Z"/></svg></span>
+</div>
+<div class="transport">
+<span class="film-toggle" role="button" tabindex="0">Play film</span>
+<div class="track" tabindex="0" role="slider" aria-label="Video position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+<time>0:00</time>
+<a href="workflow.mp4" aria-label="Open film in its own tab" target="_blank" rel="noopener">Expand ↗</a>
+</div>
+<p class="film-note">English titles. <span role="button" tabindex="0" class="read-film audio-toggle">Mute</span> · <span role="button" tabindex="0" class="read-film" aria-controls="transcript" aria-expanded="false">Read transcript</span> · <a href="workflow.srt" download>Download captions</a></p>
+<div id="transcript" hidden><span role="button" tabindex="0" data-seek="0"><b>0:00</b>Web Origami 2.0 introduces workflows. One edit, every visit.</span>
+<span role="button" tabindex="0" data-seek="3.65"><b>0:03</b>Open Workflows and choose Record workflow.</span>
+<span role="button" tabindex="0" data-seek="5.9"><b>0:05</b>Scroll until the banner appears.</span>
+<span role="button" tabindex="0" data-seek="8.35"><b>0:08</b>Pick the banner to hide it.</span>
+<span role="button" tabindex="0" data-seek="11.23"><b>0:11</b>Save a preset for this page or the whole site.</span>
+<span role="button" tabindex="0" data-seek="13.44"><b>0:13</b>Turn on Run on load.</span>
+<span role="button" tabindex="0" data-seek="15.75"><b>0:15</b>The banner stays hidden on your next visit.</span>
+<span role="button" tabindex="0" data-seek="18.15"><b>0:18</b>Use branches and loops to respond to elements as they appear or disappear.</span>
+<span role="button" tabindex="0" data-seek="22.85"><b>0:22</b>Pause when a step can’t find its target.</span>
+<span role="button" tabindex="0" data-seek="25.32"><b>0:25</b>Pick the new location on the page.</span>
+<span role="button" tabindex="0" data-seek="27.31"><b>0:27</b>Retry just that step and check the result.</span>
+<span role="button" tabindex="0" data-seek="29.94"><b>0:29</b>Start with one of ten editable templates.</span>
+<span role="button" tabindex="0" data-seek="33.06"><b>0:33</b>Web Origami for Chrome. Make the web yours.</span></div>
+</section>
+<!-- film:end -->
 <section class="play" id="play">
-<div class="meta">02 &nbsp; / &nbsp; Motion studies</div>
+<div class="meta">03 &nbsp; / &nbsp; Motion studies</div>
 <h2>Six ways to <em>move.</em></h2>
 <p>Tap a print for a short animation. In Chrome, drag the page elements yourself.</p>
 <div class="scenes">
@@ -47,16 +111,22 @@
 <div role="button" tabindex="0" class="screen"><i></i><strong>Shoji</strong>Paper screens part to let the light in.</div>
 </div>
 </section>
+
 <section class="install" id="install">
-<div><div class="meta">03 &nbsp; / &nbsp; Desktop Chrome</div><h2>Your first <em>fold.</em></h2>
-<p>Already installed? Open <b>Extension options</b> to try the bundled Four Seasons gallery, or start on a page you visit every day.</p></div>
+<div><div class="meta">04 &nbsp; / &nbsp; Desktop Chrome</div><h2>Your first<br> <em>workflow.</em></h2>
+<p>Already using Web Origami 2.0? Open <b>Extension options</b> for the workflow library or choose <b>Demo</b> in the panel to explore the sample gallery.</p>
+<p class="install-note">Chrome Web Store availability depends on review.</p></div>
 <ol>
-<li>Open <b>Web Origami</b> from the Chrome toolbar. Select a region, or point to it with <b>Magic Wand</b>.</li>
-<li>Choose <b>Quick preview</b> for a suggestion. Explore 130 layouts and effects across lists, galleries, tables and forms. Each region offers a compatible selection.</li>
-<li>Use <b>Hold to compare</b> to check the original. Choose <b>Restore this region</b> to reset the layout without changing the rest of the page.</li>
+<li>Open <b>Web Origami</b> on a page you visit often. Choose <b>Workflows → New workflow</b>. Give it a name you’ll recognize.</li>
+<li>Choose <b>Pick elements</b>. Scroll until a banner appears and select it to hide it. Use <b>Record settings</b> to capture a layout and its styling.</li>
+<li>Set the URL rule and choose <b>Save as preset</b>. Click <b>Apply</b> to run it once. For future visits, enable <b>Run on load</b> and allow access to that site.</li>
 </ol>
 </section>
-<section class="help" id="help"><div><div class="meta">04 &nbsp; / &nbsp; Support</div><h2>Need a <em>hand?</em></h2></div><div>
+<section class="help" id="help"><div><div class="meta">05 &nbsp; / &nbsp; Support</div><h2>Need a <em>hand?</em></h2></div><div>
+<h3>What if the banner loads late?</h3><p>In the workflow library, edit your preset and open <b>Triggers and limits</b>. Choose <b>Element appears</b> or <b>Scroll depth</b>. Reload the page to test the trigger. Manual tests start right away.</p>
+<h3>How do I fix a missed step?</h3><p>Open <b>Flowchart → Run and watch</b>. Pause at the step, pick a new target and retry it. Choose <b>Save changes</b> to keep the fix.</p>
+<h3>Can I run different workflows on one site?</h3><p>Yes. Match a path, query or hash. Put the workflow that should win a conflict at the top of the list.</p>
+<h3>Where are workflows stored?</h3><p>Presets, drafts and execution logs stay in Chrome on this device. Review the selectors and URL rules in a workflow export before sharing it. <a href="privacy.html">Privacy policy</a></p>
 <h3>My gallery is missing.</h3><p>Choose <b>Pick region</b> and point to a repeated item. If the page is still loading, rescan it. Chrome restricts extensions on internal pages and in the Web Store.</p>
 <h3>My design disappeared after a refresh.</h3><p>Open <b>Saved</b> and apply your preset. Choose <b>Save for this site</b> and approve site access when Chrome asks. Your design will return when the matching region loads.</p>
 <h3>How do I stop the movement?</h3><p>Choose <b>Pause</b> in the scene toolbar. Web Origami also respects reduced motion on your device.</p><h3>Still stuck?</h3><p><a href="https://github.com/tokenfunplus/tokenfunplus.github.io/issues">Open a public issue</a>. Include the version and a short example. Leave out personal data and private links.</p></div></section>
